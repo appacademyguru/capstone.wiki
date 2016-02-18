@@ -1,0 +1,6 @@
+Welcome to the survivalOfTheRichest wiki!
+
+This project will consist of a web application built using meteor that will calculate how much it would cost to live in a certain place.  Factors would include transportation, type of housing, etc.
+  The app will have an input form where users will supply the place they want to go. Then, the cost of various amenities will be pulled from a database of cities and corresponding costs, and displayed to the user.
+  This app will be a useful tool for people who want to move, and don't want to have to do extensive research.
+  The challenge of building this app will be using the database.  I predict that I will have trouble putting information into and getting out of the database, as well as turning the data into something the user can read.
