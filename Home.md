@@ -10,3 +10,4 @@ This project will consist of a web application built using meteor that will calc
 * comparing two places
 
 ![](https://github.com/appacademyguru/capstone/blob/master/page1.PNG)
+![](https://github.com/appacademyguru/capstone/blob/master/page2.PNG)
