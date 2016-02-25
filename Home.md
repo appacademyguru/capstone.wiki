@@ -8,4 +8,3 @@ This project will consist of a web application built using meteor that will calc
 ##Possible Features
 * User accounts
 * comparing two places
-* ![](C:\Users\Student\Pictures)
