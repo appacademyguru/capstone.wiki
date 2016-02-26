@@ -8,6 +8,9 @@ This project will consist of a web application built using meteor that will calc
 ##Possible Features
 * User accounts
 * comparing two places
+* search bar in the home page
+* search for city 
+* database with city info
 * 
 
 ![](https://github.com/appacademyguru/capstone/blob/master/page1.PNG)
