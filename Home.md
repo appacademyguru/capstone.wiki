@@ -15,3 +15,4 @@ This project will consist of a web application built using meteor that will calc
 
 ![](https://github.com/appacademyguru/capstone/blob/master/page1.PNG)
 ![](https://github.com/appacademyguru/capstone/blob/master/page2.PNG)
+![](https://github.com/appacademyguru/capstone/blob/master/page3.PNG)
