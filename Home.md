@@ -17,3 +17,11 @@ This project will consist of a web application built using meteor that will calc
 ![](https://github.com/appacademyguru/capstone/blob/master/page2.PNG)
 ![](https://github.com/appacademyguru/capstone/blob/master/page3.PNG)
 ![](https://github.com/appacademyguru/capstone/blob/master/page4.PNG)
+
+##Methodology
+* Use Iron Router to create dynamic and multi-page website
+* Use Mongo db to create database of cities and their demographics
+* Use Meteor to connect the two
+* Use Materialize to create interactive and user-friendly website design
+
+##Implemenation/Results
