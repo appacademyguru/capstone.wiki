@@ -11,7 +11,6 @@ This project will consist of a web application built using meteor that will calc
 * search bar in the home page
 * search for city 
 * database with city info
-* 
 
 ![](https://github.com/appacademyguru/capstone/blob/master/page1.PNG)
 ![](https://github.com/appacademyguru/capstone/blob/master/page2.PNG)
@@ -25,3 +24,9 @@ This project will consist of a web application built using meteor that will calc
 * Use Materialize to create interactive and user-friendly website design
 
 ##Implemenation/Results
+*Researched each city and manually input info into the database
+*Built front end to retrieve info from database and parse it
+*Learned that meteor doesn't like montgomery alabama
+
+##Conclusion/Discussion
+*
