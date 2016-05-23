@@ -24,9 +24,9 @@ This project will consist of a web application built using meteor that will calc
 * Use Materialize to create interactive and user-friendly website design
 
 ##Implemenation/Results
-*Researched each city and manually input info into the database
-*Built front end to retrieve info from database and parse it
-*Learned that meteor doesn't like montgomery alabama
+* Researched each city and manually input info into the database
+* Built front end to retrieve info from database and parse it
+* Learned that meteor doesn't like montgomery alabama
 
 ##Conclusion/Discussion
-*
+* 
