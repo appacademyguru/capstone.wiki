@@ -29,4 +29,5 @@ This project will consist of a web application built using meteor that will calc
 * Learned that meteor doesn't like montgomery alabama
 
 ##Conclusion/Discussion
+* I couldn't deploy the website because the school wifi is cruel
 * 
