@@ -18,16 +18,10 @@ This project will consist of a web application built using meteor that will calc
 ![](https://github.com/appacademyguru/capstone/blob/master/page4.PNG)
 
 ##Methodology
-* Use Iron Router to create dynamic and multi-page website
-* Use Mongo db to create database of cities and their demographics
-* Use Meteor to connect the two
-* Use Materialize to create interactive and user-friendly website design
+* I used Iron Router to create a dynamic and multi-page website, used Mongo db to create database of cities and their demographics, and used Meteor to connect the two. Then, I used Materialize to create an interactive and user-friendly website design.
 
 ##Implemenation/Results
-* Researched each city and manually input info into the database
-* Built front end to retrieve info from database and parse it
-* Learned that meteor doesn't like montgomery alabama
+* I researched each city and manually input the info into the database. I then built the front end to retrieve info from the database and parse it. I also learned that meteor doesn't like Montgomery, Alabama.
 
 ##Conclusion/Discussion
-* I couldn't deploy the website because the school wifi is cruel
-* 
+* I couldn't deploy the website because the school wifi is cruel. But, I did learn a lot about data collection and parsing in javascript and mongodb. I liked this project because it helped solve a real world problem, and we got to design and implement the project according to our own ideas.  
